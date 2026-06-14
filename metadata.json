@@ -1,0 +1,6 @@
+{
+  "name": "Luro",
+  "description": "A refined, simple, and elegant login page for the Luro website with a Supabase auth backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
